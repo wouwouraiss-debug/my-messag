@@ -1,199 +1,136 @@
 
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>إلى مريم ❤️</title>
-
+<title>RAISS | SYSTEM</title>
 <style>
 *{box-sizing:border-box}
-
 body{
- margin:0;
- min-height:100vh;
- font-family:Tahoma,Arial;
- background:linear-gradient(145deg,#210817,#781c46,#e65383);
- color:white;
- text-align:center;
- overflow-x:hidden;
- overflow-y:auto;
- padding:25px 15px 50px;
+ margin:0;background:#020706;color:#00ff88;
+ font-family:monospace;min-height:100vh;
 }
-
-.card{
- width:100%;
- max-width:440px;
- margin:20px auto;
- padding:30px 22px;
- background:rgba(255,255,255,.12);
- border:1px solid #ffffff40;
- border-radius:28px;
- backdrop-filter:blur(12px);
- box-shadow:0 15px 45px #0005;
- position:relative;
- z-index:2;
+header{
+ padding:22px;text-align:center;
+ border-bottom:1px solid #00ff8844;
+ font-size:28px;letter-spacing:8px;
+ text-shadow:0 0 15px #00ff88;
 }
-
-.flower{font-size:70px;animation:float 3s infinite}
-
-h1{color:#ffd0df;font-size:38px}
-
-p{line-height:2;font-size:16px}
-
+.container{max-width:600px;margin:35px auto;padding:20px}
+.panel{
+ border:1px solid #00ff8866;
+ background:#04120e;padding:25px;
+ box-shadow:0 0 25px #00ff8822;
+ border-radius:8px;margin-bottom:20px;
+}
+h2{text-align:center;letter-spacing:3px}
+input{
+ width:100%;padding:14px;margin:10px 0;
+ background:#001b12;border:1px solid #00ff88;
+ color:#00ff88;outline:none;
+}
 button{
- border:0;
- border-radius:30px;
- padding:15px 25px;
- background:#ffc7dc;
- color:#741b43;
- font-size:17px;
- font-weight:bold;
- cursor:pointer;
- margin:15px 0;
+ width:100%;padding:13px;margin-top:10px;
+ background:#003c25;color:#00ff88;
+ border:1px solid #00ff88;cursor:pointer;
+ font-weight:bold;font-family:monospace;
 }
-
-#letter,#surprise{
- display:none;
- animation:appear 1s ease;
+button:hover{background:#00ff88;color:black}
+#dashboard{display:none}
+.status{color:#00ff88;font-size:13px;line-height:2}
+#output{
+ background:#000;padding:15px;
+ min-height:130px;color:#00ff88;
+ overflow-wrap:anywhere;
 }
-
-.love{
- color:#ffd0df;
- font-size:25px;
-}
-
-.heart{
- position:fixed;
- top:-30px;
- z-index:1;
- pointer-events:none;
- animation:fall linear forwards;
-}
-
-@keyframes float{
- 50%{transform:translateY(-12px)}
-}
-@keyframes appear{
- from{opacity:0;transform:translateY(20px)}
- to{opacity:1;transform:translateY(0)}
-}
-@keyframes fall{
- to{transform:translateY(110vh) rotate(360deg);opacity:0}
-}
+footer{text-align:center;color:#347e5b;padding:20px}
 </style>
 </head>
-
 <body>
 
-<div class="card">
+<header>RAISS.exe</header>
 
-<div class="flower">🌹</div>
-<div style="font-size:25px">❤️✨</div>
+<div class="container">
 
-<h1>إلى مريم</h1>
-
-<p>هناك رسالة كتبتها لكِ من أعماق قلبي...</p>
-
-<button onclick="openLetter()">افتحي رسالتك يا مريم 💌</button>
-
-<div id="letter">
-
-<hr style="border-color:#ffffff40">
-
-<h2 class="love">مريم الجميلة ❤️</h2>
-
-<p>
-لا أعرف من أين أبدأ، ولا كيف أصف لكِ ما أشعر به،
-لكنني أعرف أن وجودكِ جعل لأيامي معنى أجمل.
-</p>
-
-<p>
-أحياناً أتساءل كيف استطاعت إنسانة واحدة أن تصبح
-بهذه الأهمية في قلبي، وكيف أصبح اسمكِ
-من أجمل الأشياء التي أحب سماعها.
-</p>
-
-<p>
-مريم، لو استطعتِ أن تنظري إلى نفسكِ بعيني،
-لعرفتِ كم أنتِ مميزة بالنسبة إليّ،
-ولفهمتِ لماذا اخترت قلبي أن يميل إليكِ أنتِ.
-</p>
-
-<p>
-لا أعدكِ بأن تكون كل الأيام مثالية،
-لكنني أتمنى أن تكون أيامكِ مليئة بالفرح،
-وأن لا تفقدي ابتسامتكِ أبداً.
-</p>
-
-<p>
-قد لا أملك أجمل الكلمات،
-لكنني أملك مشاعر صادقة أتمنى أن تصلكِ كما هي.
-</p>
-
-<p class="love">
-أنتِ لستِ مجرد صدفة في حياتي،
-أنتِ حكاية جميلة أتمنى ألا تنتهي. ❤️
-</p>
-
-<button onclick="showSurprise()">المفاجأة الأخيرة 🥹</button>
-
+<div class="panel" id="login">
+<h2>◈ SYSTEM LOGIN ◈</h2>
+<p>IDENTITY VERIFICATION REQUIRED</p>
+<input id="email" placeholder="ENTER EMAIL">
+<input id="password" type="password" placeholder="ENTER PASSWORD">
+<button onclick="login()">ACCESS SYSTEM</button>
+<p id="error" style="color:red;text-align:center"></p>
 </div>
 
-<div id="surprise">
-
-<div style="font-size:75px">🌹💗</div>
-
-<h2 class="love">مريم... ❤️</h2>
-
-<p>
-إذا كان بإمكاني أن أختار شيئاً واحداً،
-فسأختار أن أراكِ سعيدة دائماً.
+<div id="dashboard">
+<div class="panel">
+<h2>WELCOME RAISS</h2>
+<p class="status">
+[+] CONNECTION: SECURE<br>
+[+] USER: RAISS<br>
+[+] FIREWALL: ACTIVE<br>
+[+] SYSTEM: ONLINE<br>
+[+] MODE: DEMO
 </p>
-
-<p>
-شكراً لأنكِ أنتِ، بكل تفاصيلكِ الجميلة.
-</p>
-
-<h1>أحبكِ يا مريم ❤️</h1>
-
-<p>من شخص يحمل لكِ مكانة خاصة في قلبه 🥹</p>
-
-<div style="font-size:35px">💞🌸🦋</div>
-
 </div>
 
+<div class="panel">
+<h2>◈ HACKER TOOLS ◈</h2>
+<button onclick="scan()">SYSTEM SCANNER</button>
+<button onclick="scan()">IP ANALYZER</button>
+<button onclick="scan()">FIREWALL CHECK</button>
+<button onclick="scan()">NETWORK SCAN</button>
 </div>
+
+<div class="panel">
+<h2>TERMINAL</h2>
+<div id="output">RAISS TERMINAL READY...<br>Waiting for command...</div>
+</div>
+
+<button onclick="logout()">LOG OUT</button>
+</div>
+</div>
+
+<footer>RAISS SYSTEM © 2026 | DEMO INTERFACE</footer>
 
 <script>
+function login(){
+ let e=document.getElementById("email").value;
+ let p=document.getElementById("password").value;
 
-function openLetter(){
- document.getElementById("letter").style.display="block";
- document.querySelector("button").style.display="none";
- hearts();
-}
-
-function showSurprise(){
- document.getElementById("surprise").style.display="block";
- hearts();
-}
-
-function hearts(){
- for(let i=0;i<35;i++){
-  setTimeout(()=>{
-   let h=document.createElement("div");
-   h.className="heart";
-   h.innerText=["❤️","💕","💗","🌸","✨"][Math.floor(Math.random()*5)];
-   h.style.left=Math.random()*100+"vw";
-   h.style.fontSize=(18+Math.random()*20)+"px";
-   h.style.animationDuration=(3+Math.random()*4)+"s";
-   document.body.appendChild(h);
-   setTimeout(()=>h.remove(),8000);
-  },i*100);
+ if(e==="wouwouraiss@gmail.com" && p==="ayoub55"){
+ document.getElementById("login").style.display="none";
+ document.getElementById("dashboard").style.display="block";
+ }else{
+ document.getElementById("error").innerText=
+ "ACCESS DENIED // INVALID CREDENTIALS";
  }
 }
 
-</script>
+function scan(){
+ let o=document.getElementById("output");
+ let messages=[
+ "[+] Initializing demo scanner...",
+ "[+] Analyzing simulated network...",
+ "[+] Checking virtual firewall...",
+ "[+] Encryption simulation: ACTIVE",
+ "[+] No real devices accessed.",
+ "[✓] DEMO SCAN COMPLETED SUCCESSFULLY"
+ ];
+ o.innerHTML="";
+ let i=0;
+ let timer=setInterval(()=>{
+ o.innerHTML+=messages[i]+"<br>";
+ i++;
+ if(i>=messages.length)clearInterval(timer);
+ },650);
+}
 
+function logout(){
+ document.getElementById("dashboard").style.display="none";
+ document.getElementById("login").style.display="block";
+ document.getElementById("password").value="";
+}
+</script>
 </body>
 </html>
